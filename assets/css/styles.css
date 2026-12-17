@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+}
+
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+body {
+    font-family: arial, sans-serif;
+    background: #fceabb;
+    /* for browsers without gradient support */
+    background: linear-gradient(#fceabb 0%, #f8b500 50%, #fccd4d 100%);
+}
+
+/*styling the navigation*/
+#mainNav {
+    background-color: #333;
+
+}
+
+#mainNav a {
+    color: #ffff;
+    text-decoration: none;
+}
+
+#mainNav li {
+    display: inline-block;
+    padding: 1em;
+}
+
+#mainNav li:hover {
+    background-color: orange;
+}
+
+#mainNav .dropdown-content {
+    display: none;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2)
+}
+
+#mainNav .dropdown-content a {
+    display: block;
+    position: absolute;
+    top: 48px;
+    left: 0px;
+}
+
+
+header {
+    text-align: center;
+}
+
+#content {
+    background-color: rgba(255, 255, 255, .3);
+    width: 80%;
+    padding: 20px;
+    margin: 50px auto;
+}
+
+#subNav ul {
+    list-style: none;
+    padding: 0;
+}
+
+#subNav a {
+    font-family: 'luckiest Guy' cursive;
+    color: #ffff;
+    text-decoration: none;
+}
+
+#subNav li {
+    background-color: #fccd4d;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+#subNav {
+    float: left;
+    width: 25%;
+}
+
+#subnav {
+    float: left;
+    width: 25%;
+    padding-right: 20px;
+}
+
+#subNav li:hover {
+    background-color: #fceabb;
+}
+
+#main {
+    float: left;
+    width: 75%;
+    height: 400px;
+    overflow: auto;
+    padding-right: 50px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    clear: both;
+}
