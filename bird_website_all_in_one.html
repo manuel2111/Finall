@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bird World | Discover Amazing Birds</title>
+  <style>
+    /* GENERAL STYLES */
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      color: #263238;
+      background: #f4f7f6;
+    }
+
+    /* HEADER */
+    header {
+      background: #174c43;
+      color: white;
+      text-align: center;
+      padding: 38px 8%;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+    }
+
+    header p {
+      margin: 8px 0 0;
+    }
+
+    /* NAVIGATION */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px;
+      background: #103b35;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 9px 16px;
+      border-radius: 6px;
+      transition: background 0.2s ease;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      background: #367b6d;
+    }
+
+    /* PAGE CONTENT */
+    main {
+      width: min(100% - 32px, 1000px);
+      margin: 32px auto;
+    }
+
+    section {
+      background: white;
+      padding: clamp(20px, 4vw, 36px);
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
+      margin-bottom: 28px;
+      scroll-margin-top: 85px;
+    }
+
+    .hero {
+      text-align: center;
+    }
+
+    .bird-symbol {
+      font-size: 5rem;
+      line-height: 1.2;
+      margin: 8px 0 18px;
+    }
+
+    h2 {
+      color: #174c43;
+      margin-top: 0;
+    }
+
+    h3 {
+      color: #28695c;
+    }
+
+    .bird-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .bird-links a {
+      display: block;
+      background: #e4efeb;
+      color: #174c43;
+      text-decoration: none;
+      text-align: center;
+      font-weight: bold;
+      padding: 22px;
+      border-radius: 10px;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .bird-links a:hover,
+    .bird-links a:focus {
+      background: #c8dfd7;
+      transform: translateY(-3px);
+    }
+
+    .bird-links .bird-symbol {
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .back-to-top {
+      display: inline-block;
+      color: #174c43;
+      font-weight: bold;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+
+    .back-to-top:hover {
+      text-decoration: underline;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #103b35;
+      color: white;
+      text-align: center;
+      padding: 22px;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    /* MOBILE RESPONSIVENESS */
+    @media (max-width: 600px) {
+      header {
+        padding: 25px 16px;
+      }
+
+      nav {
+        gap: 4px;
+      }
+
+      nav a {
+        padding: 8px 10px;
+        font-size: 0.95rem;
+      }
+
+      main {
+        margin: 18px auto;
+      }
+
+      .bird-symbol {
+        font-size: 4rem;
+      }
+    }
+  </style>
+</head>
+
+<body id="top">
+
+  <!-- HEADER -->
+  <header>
+    <h1>Welcome to Bird World</h1>
+    <p>Discover the fascinating world of birds</p>
+  </header>
+
+  <!-- NAVIGATION MENU -->
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#eagles">Eagles</a>
+    <a href="#pigeons">Pigeons</a>
+    <a href="#parrots">Parrots</a>
+  </nav>
+
+  <main>
+
+    <!-- HOME / INTRODUCTION SECTION -->
+    <section id="home" class="hero">
+      <div class="bird-symbol" aria-hidden="true">🐦</div>
+      <h2>Introduction</h2>
+      <p>
+        Welcome to our website! Here, we will explore the fascinating world of birds,
+        focusing on parrots, eagles, and pigeons. We will learn about where they live,
+        what they eat, and what their daily lives look like. We will also explore their
+        families, the species they belong to, and the unique characteristics that make
+        each of these birds special. Join us as we discover more about these amazing creatures!
+      </p>
+
+      <h2>Explore the Birds</h2>
+      <div class="bird-links">
+        <a href="#eagles">
+          <span class="bird-symbol" aria-hidden="true">🦅</span>
+          Learn About Eagles
+        </a>
+        <a href="#pigeons">
+          <span class="bird-symbol" aria-hidden="true">🕊️</span>
+          Learn About Pigeons
+        </a>
+        <a href="#parrots">
+          <span class="bird-symbol" aria-hidden="true">🦜</span>
+          Learn About Parrots
+        </a>
+      </div>
+    </section>
+
+    <!-- EAGLES SECTION -->
+    <section id="eagles">
+      <div class="bird-symbol" aria-hidden="true">🦅</div>
+      <h2>All About Eagles</h2>
+
+      <h3>What Is an Eagle?</h3>
+      <p>
+        An eagle is a large bird of prey in the family Accipitridae, known for powerful
+        flight, keen eyesight, and strong talons. There are about 68 species worldwide,
+        mostly in Eurasia and Africa, with smaller numbers in the Americas and Australia.
+      </p>
+
+      <h3>Habitat</h3>
+      <p>
+        Eagles live in many environments, including coasts, lakes, rivers, open mountains,
+        grasslands, and dense tropical forests. Bald eagles favor trees near water and often
+        gather near lakes and rivers in winter.
+      </p>
+
+      <h3>Interesting Facts</h3>
+      <ul>
+        <li>The name eagle comes from an older meaning of “white-headed.”</li>
+        <li>Bald eagles usually develop their signature white head and tail feathers between
+          about 4 and 7 years of age.</li>
+        <li>Bald eagles are opportunistic scavengers and sometimes steal fish from other birds,
+          such as ospreys.</li>
+      </ul>
+
+      <h3>How Eagles Fly</h3>
+      <p>
+        Eagles use their large, strong wings and feathers to fly. They flap their wings
+        downward to lift their bodies into the sky. Once high up, they spread their wings
+        and glide without flapping. They also use warm air currents called thermals to gain
+        height and save energy. Their wings and tails help them turn, change direction, and
+        control their speed.
+      </p>
+      <a class="back-to-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <!-- PIGEONS SECTION -->
+    <section id="pigeons">
+      <div class="bird-symbol" aria-hidden="true">🕊️</div>
+      <h2>All About Pigeons</h2>
+
+      <h3>What Is a Pigeon?</h3>
+      <p>
+        Pigeons are stout-bodied birds in the family Columbidae, a group of more than
+        300 species that also includes doves. The bird most commonly seen in cities
+        around the world is the feral rock pigeon.
+      </p>
+
+      <h3>Appearance and Diet</h3>
+      <p>
+        Pigeons generally have plump bodies, small heads, short necks, and slender bills.
+        Their sizes vary widely, from tiny ground doves around 6 inches long to large
+        crowned pigeons weighing over 6 pounds. Most eat seeds, fruit, and plants,
+        along with occasional insects or snails.
+      </p>
+
+      <h3>How Pigeons Drink</h3>
+      <p>
+        Unlike most birds, which scoop up water and tilt their heads back to swallow,
+        pigeons and doves can suck water continuously.
+      </p>
+
+      <h3>Intelligence and History</h3>
+      <p>
+        Pigeons have thrived alongside humans across nearly every continent. They often
+        nest on building ledges that resemble their ancestral cliff habitats. They can
+        recognize themselves in mirrors, memorize hundreds of distinct images, and
+        navigate home from hundreds of miles away using the Earth's magnetic field
+        and their sense of smell.
+      </p>
+      <p>
+        Although they are sometimes dismissed as common city scavengers, pigeons have
+        a rich history as wartime messengers and remain an important part of urban
+        wildlife ecosystems around the world.
+      </p>
+      <a class="back-to-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <!-- PARROTS SECTION -->
+    <section id="parrots">
+      <div class="bird-symbol" aria-hidden="true">🦜</div>
+      <h2>All About Parrots</h2>
+
+      <h3>What Is a Parrot?</h3>
+      <p>
+        Parrots belong to the order Psittaciformes. They are mostly tropical and
+        subtropical birds known for their strong curved beaks, upright stance, and
+        feet with two toes pointing forward and two pointing backward.
+      </p>
+
+      <h3>Species and Size</h3>
+      <p>
+        There are roughly 410 parrot species across four families. They range from
+        tiny pygmy parrots around 3 to 4 inches long to large macaws reaching about
+        40 inches. These birds include macaws, cockatoos, parakeets, and lovebirds.
+      </p>
+
+      <h3>Behavior and Intelligence</h3>
+      <p>
+        Parrots are highly social, intelligent, and vocal. Many mimic sounds or human
+        speech. They often chew, climb, and play to stay mentally stimulated. Boredom
+        or stress can trigger loud calling or feather plucking.
+      </p>
+
+      <h3>Food and Special Features</h3>
+      <p>
+        Parrots use their powerful hooked bills and flexible feet like hands to climb
+        branches and crack open hard nuts, seeds, and fruit. Their feet have two toes
+        pointing forward and two pointing backward.
+      </p>
+      <p>
+        Parrots are famous for mimicking sounds and human speech. They are also among
+        the longest-living birds, with larger species capable of living for several decades.
+      </p>
+      <a class="back-to-top" href="#top">↑ Back to top</a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Bird World. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
